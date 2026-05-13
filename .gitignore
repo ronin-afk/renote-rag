@@ -1,0 +1,23 @@
+# Environment Variables (CRITICAL: Never commit API keys!)
+.env
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Application Data (Databases & Vector Storage)
+data/
+
+# User Uploads
+uploads/
+
+# Python Cache Files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS generated files
+.DS_Store
+Thumbs.db

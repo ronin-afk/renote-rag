@@ -1,0 +1,67 @@
+{
+	"info": {
+		"name": "RAG Backend API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "1. Register",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"username\": \"vikram\",\n    \"password\": \"password123\"\n}",
+					"options": { "raw": { "language": "json" } }
+				},
+				"url": "http://localhost:8000/register"
+			}
+		},
+		{
+			"name": "2. Login",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{ "key": "username", "value": "vikram", "type": "text" },
+						{ "key": "password", "value": "password123", "type": "text" }
+					]
+				},
+				"url": "http://localhost:8000/login"
+			}
+		},
+		{
+			"name": "3. Upload Document",
+			"request": {
+				"method": "POST",
+				"header": [
+					{ "key": "Authorization", "value": "Bearer {{YOUR_TOKEN}}", "type": "text" }
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{ "key": "file", "type": "file", "src": [] }
+					]
+				},
+				"url": "http://localhost:8000/upload"
+			}
+		},
+		{
+			"name": "4. Chat with Document",
+			"request": {
+				"method": "POST",
+				"header": [
+					{ "key": "Authorization", "value": "Bearer {{YOUR_TOKEN}}", "type": "text" }
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"question\": \"What is the main topic of my document?\"\n}",
+					"options": { "raw": { "language": "json" } }
+				},
+				"url": "http://localhost:8000/chat"
+			}
+		}
+	]
+}
