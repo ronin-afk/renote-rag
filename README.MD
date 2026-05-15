@@ -72,7 +72,7 @@ python3 -c "import secrets; print(secrets.token_urlsafe(32))"
 
 **Action Required:** Copy the generated token string from your terminal. Open your newly created `.env` file and update the following fields with your actual credentials:
 ```env
-GOOGLE_API_KEY=your_gemini_api_key_here
+OPENAI_API_KEY=your_gemini_api_key_here
 JWT_SECRET_KEY=paste_the_generated_key_here
 ```
 
